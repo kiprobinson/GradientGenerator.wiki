@@ -8,4 +8,4 @@ The PHP file is called directly, and it outputs an image with the proper HTML he
 
 And get output like this:
 
-**Image needed...**
+![Example gradient](http://i.imgur.com/NBAnC9i.png)
