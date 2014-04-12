@@ -14,7 +14,7 @@ Default value: `5*1024*1024` (5 MB)
 
 The minimum width of the gradient. Mainly applicable to horizontal or vertical gradients. This does not need to be large, because the gradient will be used as a repeated background.
 
-Default value: 4
+Default value: `4`
 
 ### MIN_LENGTH
 
