@@ -4,7 +4,13 @@ This is a tool I wrote before CSS gradients were supported by most browsers. Bac
 
 The PHP file is called directly, and it outputs an image with the proper HTML headers. This means you can do something like this:
 
-    <div style="width:200px;background-image:url('/gradient.php?start=ff0000&end=ffff00&length=200')">Hello<br/>world!</div>
+    <style>
+      #gradient-demo {
+        width: 200px;
+        background-image:url('/gradient.php?start=ff0000&end=ffff00&length=200');
+      }
+    </style>
+    <div id="gradient-demo">Hello<br/>world!</div>
 
 And get output like this:
 
