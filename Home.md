@@ -9,3 +9,8 @@ The PHP file is called directly, and it outputs an image with the proper HTML he
 And get output like this:
 
 ![Example gradient](http://i.imgur.com/NBAnC9i.png)
+
+## Further information
+
+* [Configuration](https://github.com/kiprobinson/GradientGenerator/wiki/Configuration)
+* [Parameters](https://github.com/kiprobinson/GradientGenerator/wiki/Parameters)
