@@ -12,5 +12,5 @@ And get output like this:
 
 ## Further information
 
-* [Configuration](https://github.com/kiprobinson/GradientGenerator/wiki/Configuration)
-* [Parameters](https://github.com/kiprobinson/GradientGenerator/wiki/Parameters)
+* [[Configuration]]
+* [[Parameters]]
