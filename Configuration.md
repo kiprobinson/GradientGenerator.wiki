@@ -30,6 +30,6 @@ Default value: `9999`
 
 ### ERR_DIFFUSION
 
-Whether or not to use error diffusion. Should be `0` or `1`
+Whether or not to use [[error diffusion]]. Should be `0` or `1`
 
 Default value: `1`
